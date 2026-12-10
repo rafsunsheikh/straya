@@ -1,0 +1,21 @@
+# Straya
+
+> A free map game of Australia built from government open data: 102 towns and cities, the eight states and territories, and the whole country, with people, rent, income, jobs, services, universities, disasters and climate. Every figure names its source.
+
+Site: https://rafsunsheikh.github.io/straya/
+
+## MCP server
+
+Straya answers the Model Context Protocol at https://straya.rafsunsheikh116-6a6.workers.dev/mcp (Streamable HTTP, POST only, no sign-in, read-only). It is free and rate limited. Tools:
+
+- find_town: Search Straya's 102 Australian towns and cities by name.
+- town_profile: Facts about one Australian town or city: people and growth, rent, income, jobs and pay, what the town is strong in, hospitals, police and fire stations, universities, disasters and climate, each next to the figure for all of Australia, with the source of every figure and a link to the town on the Straya map.
+- compare_towns: Put 2 or 3 Australian towns side by side on rent, income, unemployment, pay, jobs growth, population growth, distance to a hospital and a university, age, disasters, cyclones, fire and hot days, marking which is better on each.
+- suggest_towns: Suggest the 5 Australian towns that best fit what matters to someone choosing where to live or start a business.
+- state_profile: Facts about one Australian state or territory: people and growth, size of the economy and pay per person, rent and income, jobs, what it is strong in, goods exports and its biggest towns.
+
+## Pages
+
+- Each town: https://rafsunsheikh.github.io/straya/city/<id>/ (for example https://rafsunsheikh.github.io/straya/city/ballarat/)
+- Each state: https://rafsunsheikh.github.io/straya/state/<nsw|vic|qld|sa|wa|tas|nt|act>/
+- Sitemap: https://rafsunsheikh.github.io/straya/sitemap.xml
